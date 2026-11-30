@@ -1,0 +1,11 @@
+Buds Mapper lets you choose what your earbud gestures do. It listens for the standard media commands your buds send (play/pause, next, previous, play, pause, stop, headset hook) and runs the action you assign to each one.
+
+Built-in actions: play/pause, next and previous track, volume up and down, voice assistant, game mode (Do Not Disturb), mute/unmute, flashlight, or do nothing.
+
+Custom actions: open any app, call a number, or open a link (for example a WhatsApp link with a preset message).
+
+Commands with no assignment are passed to your music app, so normal playback keeps working.
+
+Designed for the OnePlus Nord Buds 3r, but it works with any earbuds that send standard media commands. Settings stored inside the buds (noise control, equalizer, firmware) use a private protocol and are not supported.
+
+No ads, no tracking, no network access.
